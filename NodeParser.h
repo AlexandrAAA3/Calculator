@@ -4,12 +4,7 @@
 #include <memory>
 #include <stdexcept>
 #include <string>
-#include <functional>
-#include <unordered_map>
-
-using PluginFunc = std::function<double(double)>;
-
-extern std::unordered_map<std::string, PluginFunc> functionTable;
+#include "FunctionTable.h"
 
 class Node {
 public:

@@ -4,6 +4,7 @@
 #include <vector>
 #include <memory>
 #include "Token.h"
+#include "FunctionTable.h"
 #include "NodeParser.h"
 
 class Parser {

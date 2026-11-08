@@ -5,13 +5,13 @@ Parser::Parser(const std::vector<Token> &tokens) : P_tokens(tokens) {
 }
 
 Token Parser::peek() const {
-    if (pos >= P_tokens.size())
+    if (static_cast<size_t>(pos) >= P_tokens.size())
         return {TokenType::End, 0.0, ""};
     return P_tokens[pos];
 }
 
 Token Parser::advance() {
-    if (pos >= P_tokens.size())
+    if (static_cast<size_t>(pos) >= P_tokens.size())
         return {TokenType::End, 0.0, ""};
     return P_tokens[pos++];
 }

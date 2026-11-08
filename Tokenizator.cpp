@@ -7,7 +7,7 @@ std::vector<Token> Tokenizator::tokenize(const std::string &in_string) {
     std::string buff;
     std::vector<Token> out_vector;
 
-    for (int i{}; i < in_string.size(); i++) {
+    for (size_t i{}; i < in_string.size(); i++) {
         char c{in_string[i]};
 
         if (std::isdigit(c) || c == '.') {
@@ -47,19 +47,19 @@ std::vector<Token> Tokenizator::tokenize(const std::string &in_string) {
                 out_vector.push_back({TokenType::Plus, 0.0, ""});
                 break;
             case '-':
-                out_vector.push_back({TokenType::Minus});
+                out_vector.push_back({TokenType::Minus, 0.0, ""});
                 break;
             case '*':
-                out_vector.push_back({TokenType::Star});
+                out_vector.push_back({TokenType::Star, 0.0, ""});
                 break;
             case '/':
-                out_vector.push_back({TokenType::Slash});
+                out_vector.push_back({TokenType::Slash, 0.0, ""});
                 break;
             case '(':
-                out_vector.push_back({TokenType::L_brack});
+                out_vector.push_back({TokenType::L_brack, 0.0, ""});
                 break;
             case ')':
-                out_vector.push_back({TokenType::R_brack});
+                out_vector.push_back({TokenType::R_brack, 0.0, ""});
                 break;
             default:
                 //throw std::invalid_argument("ERROR_T2, incorrect character: " + std::string(1, c));

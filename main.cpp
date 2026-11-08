@@ -3,7 +3,7 @@
 #include <vector>
 #include "Tokenizator.h"
 #include "Parser.h"
-#include "NodeParser.h"
+#include "FunctionTable.h"
 
 using namespace std;
 
